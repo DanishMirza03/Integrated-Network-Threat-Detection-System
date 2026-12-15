@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Credentials
+.env
+.env.*
+*.key
+secrets.*
+
+# Logs and packet captures
+*.log
+*.pcap
+*.pcapng
+snort_logs/
+
+# Generated reports and private data
+openvas_report/
+reports/
+META/
+*.sent_openvas_reports.json
+
+# Temporary files
+.DS_Store
